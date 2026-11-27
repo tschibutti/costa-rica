@@ -10,28 +10,42 @@
 
 ## 1. Entscheidungen und Wünsche
 
-Aus unserer bisherigen Analyse und dem Decision Log sind folgende Entscheide und Rahmenbedingungen für die Überarbeitung gesetzt:
+Aus unserer bisherigen Analyse und dem Decision Log sind folgende Entscheide und Rahmenbedingungen für das definitive Reiseprogramm ([`REISEPROGRAMM.md`](./REISEPROGRAMM.md)) gesetzt:
 
-* **Reduktion auf «Station 0 + 7 Hauptstationen» (statt 9 Stationen):**
-  * Um mehr Ruhe für die Familie ins Programm zu bringen, reduzieren wir die Rundreise auf **Station 0 (1–2 Nächte Ankommen nach der Landung)** plus **7 Hauptstationen**.
-* **Verzicht auf die Stadt San José (Station 0 im Grünen):**
-  * Wir verzichten komplett auf den Aufenthalt mitten in der Innenstadt von San José ([Hotel Aranjuez](https://www.hotelaranjuez.com/)). Stattdessen übernachten wir nach der Landung für 1 bis max. 2 Nächte im Grünen nahe dem Flughafen SJO (**Alajuela / Heredia**) in einer Unterkunft mit Pool, Garten und eigenem Restaurant zur kurzen Erholung vom Jetlag.
-* **Verzicht auf Puerto Viejo de Talamanca (Südkaribik):**
-  * Die abgelegene Station *Puerto Viejo de Talamanca* wird komplett gestrichen (vermeidet zudem das Malaria-/Dengue-Fokusgebiet in der Provinz Limón). Die beiden dortigen Natur-Erlebnisse werden auf der restlichen Route abgedeckt (Küsten-Regenwaldspaziergang in *Manuel Antonio* statt *Cahuita*; *The Ara Project* bei Sámara statt *Ara Manzanillo*).
-* **7 Tage (Nächte) am Stück am Meer in Sámara / Playa Carrillo:**
-  * Wir wollen zwingend **7 Nächte am Stück am Meer** an einem familienfreundlichen Ort verbringen. Dafür wurde **Sámara / Playa Carrillo** ausgewählt (geschützte Riff-Bucht ohne gefährliche Unterströmungen, flach abfallender Sandstrand, Gezeitenbecken bei Ebbe, Palmenschatten).
+* **Reduktion auf «Station 0 + 6 Hauptstationen» (statt 9 Stationen):**
+  * Um mehr Ruhe für die Familie ins Programm zu bringen und keinen einzigen hektischen 2-Nächte-Stopp mehr auf der Rundreise zu haben, reduzieren wir die Route auf **Station 0 (2 Nächte Ankommen nach der Landung)** plus **6 Hauptstationen** (mit jeweils 3 bis 6 Nächten pro Station):
+    * **Station 0 (2 Nächte):** Alajuela (`Ankommen, Pool`) – **Fixiert:** [Buena Vista Chic Hotel](https://www.hotelbuenavistacr.com/) inkl. Ausflugsempfehlung *La Paz Waterfall Gardens*
+    * **Station 1 (3 Nächte):** Santa Elena / Monteverde (`Regenwald`)
+    * **Station 2 (6 Nächte):** Sámara (`Strand`) – **Fixiert:** [Bahia Beachfront Hotel & Restaurant](https://bahiahotelsamara.com/) direkt am ruhigen Südstrand
+    * **Station 3 (4 Nächte):** Rincón de la Vieja (`Cowboy-Ranch, Thermalquellen`) – **Fixiert:** [Hotel Hacienda Guachipelín](https://www.guachipelin.com/)
+    * **Station 4 (3 Nächte):** Caño Negro (`Regenwald`)
+    * **Station 5 (5 Nächte):** La Fortuna / Arenal (`Thermalquellen`) – **Fixiert:** [Hotel Los Lagos Spa & Resort](https://www.hotelloslagos.com/)
+    * **Station 6 (5 Nächte):** Puerto Viejo de Sarapiquí (`Regenwald`)
+* **Verzicht auf die Stadt San José (Station 0 im Grünen fixiert):**
+  * Wir verzichten komplett auf den Aufenthalt mitten in der Innenstadt von San José ([Hotel Aranjuez](https://www.hotelaranjuez.com/)). Stattdessen übernachten wir nach der Landung für **2 Nächte** im **[Buena Vista Chic Hotel](https://www.hotelbuenavistacr.com/)** in Alajuela (mit solar-beheiztem Pool, Garten und Restaurant) und besuchen von dort aus vormittags die **La Paz Waterfall Gardens**.
+* **Verzicht auf Puerto Viejo de Talamanca (Südkaribik) UND Manuel Antonio (Zentralpazifik):**
+  * *Puerto Viejo de Talamanca* entfällt komplett (vermeidet die lange Fahrt sowie das Malaria-/Dengue-Fokusgebiet in der Provinz Limón).
+  * Auch auf *Manuel Antonio* (und die auf dem Weg liegende *José's Crocodile River Tour am Río Tárcoles*) verzichten wir bewusst, da Manuel Antonio sehr touristisch ist und die Weiterfahrt nach Monteverde sonst unnötig lang würde. Stattdessen starten wir von Station 0 (Alajuela) auf direktem, kurzem Weg nach **Monteverde (Station 1)**.
+* **6 Nächte am Stück am Meer in Sámara ([Bahia Beachfront Hotel](https://bahiahotelsamara.com/)):**
+  * Wir verbringen **6 Nächte am Stück direkt am Strand von Sámara** im **[Bahia Beachfront Hotel & Restaurant](https://bahiahotelsamara.com/)** (ruhiger Südabschnitt direkt bei den flachen Gezeitenbecken, geschützte Riff-Bucht ohne gefährliche Unterströmungen, eigenes Strandrestaurant im Sand, Ausflug zum Nachbarstrand **Playa Carrillo** unter Kokospalmen).
 * **Wetteroptimierte Routen-Reihenfolge (im Uhrzeigersinn für April/Mai):**
-  * Da Ende April am Pazifik und auf der Nicoya-Halbinsel noch das sonnige Ende der Trockenzeit herrscht, während im nördlichen Regenwald (Caño Negro, La Fortuna, Sarapiquí) im April und Mai nahezu identisches Klima herrscht, soll die bestehende Route **gedreht (im Uhrzeigersinn)** gefahren werden: Start am Pazifik (`Manuel Antonio -> Monteverde -> Sámara -> Rincón de la Vieja`) und Abschluss im Norden (`Caño Negro -> La Fortuna -> Sarapiquí`).
+  * Da Ende April im Nordwesten und auf der Nicoya-Halbinsel noch das sonnige Ende der Trockenzeit herrscht, während im nördlichen Regenwald (Caño Negro, La Fortuna, Sarapiquí) im April und Mai nahezu identisches Klima herrscht, fahren wir die Route **im Uhrzeigersinn**: Start in `Alajuela -> Monteverde -> Sámara -> Rincón de la Vieja` und Abschluss im Norden (`Caño Negro -> La Fortuna -> Sarapiquí`).
+* **Drei abwechslungsreiche Fluss-Bootstouren im Programm:**
+  * Als Ersatz für die gestrichene Tárcoles-Tour und als entspanntes Natur-Highlight für die Familie nehmen wir **alle 3 Fluss-Touren** im Norden ins Programm auf:
+    1. **Station 4 (Caño Negro):** `[geplant]` Bootstour auf dem Río Frío & durch die Urwald-Lagunen
+    2. **Station 5 (La Fortuna):** `[empfehlung]` Ruhiger «Safari Float» im Schlauchboot (ohne Motor) auf dem Río Peñas Blancas
+    3. **Station 6 (Sarapiquí):** `[empfehlung]` Dschungel-Bootstour auf dem Río Sarapiquí (Krokodile, Leguane & Affen)
 * **Entspannter Tagesrhythmus (Maximal 1 Programm pro Tag):**
-  * Wir planen **maximal 1 Aktivität pro Tag** ein (bevorzugt vormittags ab ca. 07:30–09:00 Uhr, wenn die Kinder ausgeruht sind und bevor am Nachmittag tropische Mai-Schauer einsetzen). Der Nachmittag bleibt frei für Pool, Strand oder Erholung in der Unterkunft.
-* **Familien-Highlight Pferdereiten am Strand:**
-  * In **Sámara / Playa Carrillo** soll ein **privater Familien-Strandausritt im Schritt** (vormittags) eingeplant werden, bei dem die Tochter am Führstrick eines Guides reitet und der Sohn ebenfalls am Führstrick geführt wird oder bei Vater/Mutter im Sattel mitreitet.
+  * Wir planen **maximal 1 Aktivität pro Tag** ein (bevorzugt vormittags ab ca. 07:30–09:00 Uhr, wenn die Kinder ausgeruht sind und bevor am Nachmittag tropische Mai-Schauer einsetzen). Der Nachmittag bleibt frei für Pool, Thermalquellen, Strand oder Erholung in der Unterkunft.
+* **Familien-Highlight Pferdereiten (am Strand & auf der Cowboy-Ranch):**
+  * Sowohl in **Sámara** (privater Familien-Strandausritt im Schritt) als auch auf der **Hacienda Guachipelín in Rincón de la Vieja** (Cowboy-Ranchritt) ist geführtes Pferdereiten mit Führstrick/Mitreiten als `[empfehlung]` fest eingeplant.
 * **Kindergerechter Ersatz für den Nationalpark Tenorio (Río Celeste):**
-  * Auf die steile Wanderung im *Nationalpark Tenorio* (rund 250 steile Treppenstufen am Wasserfall, bei Regen sehr rutschig) wird mit den Kindern verzichtet. Stattdessen wünschen wir uns auf der Etappe zwischen *Rincón de la Vieja* und *Caño Negro* einen entspannten Stopp am flachen **Wasserfall Llanos de Cortés** oder in einem **flachen Faultier-Garten in Bijagua** (*Finca Verde / Tapir Valley*).
-* **Mückenschutz zwingend – Klimatisierung optional (Regenwald-Feeling willkommen):**
-  * Eine Klimaanlage (`A/C`) ist in den Unterkünften **nicht zwingend notwendig**, ein zuverlässiger **Mückenschutz (lückenlose Insektengitter an Fenstern und Türen bzw. Moskitonetze)** hingegen schon. Je nach Station (insbesondere im Regenwald wie in Sarapiquí) möchten wir bewusst auch das authentische **Regenwald-Feeling** erleben.
+  * Auf die steile Wanderung im *Nationalpark Tenorio* (rund 250 steile Treppenstufen am Wasserfall) wird mit den Kindern verzichtet. Stattdessen wünschen wir uns auf der Etappe zwischen *Rincón de la Vieja* und *Caño Negro* einen entspannten Stopp am flachen **Wasserfall Llanos de Cortés** oder in einem **flachen Faultier-Garten in Bijagua** (*Finca Verde / Tapir Valley*).
+* **Mückenschutz zwingend – Klimatisierung optional (echtes Regenwald-Feeling & warme Thermalquellen):**
+  * Eine Klimaanlage (`A/C`) ist in den Unterkünften **nicht zwingend notwendig**, ein zuverlässiger **Mückenschutz (lückenlose Insektengitter an Fenstern und Türen bzw. Moskitonetze)** hingegen schon.
+  * In **Monteverde** und **Sarapiquí** erleben wir bewusst das authentische Wald-/Regenwald-Feeling (wo ein Pool zweitrangig ist), während wir in **Rincón de la Vieja** ([Hacienda Guachipelín](https://www.guachipelin.com/)) und **La Fortuna** ([Hotel Los Lagos Spa & Resort](https://www.hotelloslagos.com/)) warme, natürlich beheizte Thermalquellen geniessen.
 * **Gezielte Hotel-Upgrades nach Preis-Leistungs-Verhältnis:**
-  * Unser Fokus liegt auf familienfreundlichen Lodges mit gutem Standard (kein übertriebener Luxus), schönem Pool, gutem Mückenschutz und unkompliziertem Abendessen direkt vor Ort. Für sinnvolle Upgrades haben wir noch **etwas Budget-Spielraum**.
+  * Unser Fokus liegt auf familienfreundlichen Lodges mit gutem Standard, warmen Thermal-/Bademöglichkeiten, gutem Mückenschutz und unkompliziertem Abendessen direkt vor Ort. Für sinnvolle Upgrades (wie das bereits fixierte [Hotel Los Lagos Spa & Resort](https://www.hotelloslagos.com/) in La Fortuna) haben wir noch **etwas Budget-Spielraum**.
 
 ---
 
