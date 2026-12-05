@@ -1,6 +1,8 @@
 # Costa Rica Familienreise 2027 – Reiseplanung & Entscheidungsübersicht
 
 > 👉 **[Zum definitiven Reiseprogramm (Übersichtstabelle der 7 Stationen inkl. Fahrzeiten: `REISEPROGRAMM.md`)](./REISEPROGRAMM.md)**
+>
+> 🗺️ **[Gesamte Costa-Rica-Route auf Google Maps anzeigen (Station 1 bis 7 + Flughafen SJO)](https://www.google.com/maps/dir/?api=1&origin=Buena+Vista+Chic+Hotel+Alajuela+Costa+Rica&waypoints=Cala+Lodge+Monteverde+Costa+Rica%7CLocanda+Samara+Beach+Samara+Costa+Rica%7CHotel+Hacienda+Guachipelin+Costa+Rica%7CHotel+Los+Lagos+Spa+Resort+La+Fortuna+Costa+Rica%7CSelva+Verde+Lodge+Sarapiqui+Costa+Rica%7CHotel+y+Club+Punta+Leona+Garabito+Costa+Rica&destination=Juan+Santamaria+International+Airport+Alajuela+Costa+Rica&travelmode=driving)**
 
 * **Reisezeitraum:** 19. April 2027 bis 18. Mai 2027 (29 Tage / 28 Nächte vor Ort; Rückflug am 17.05.2027 um 18:50 Uhr ab SJO, Ankunft in der Schweiz am 18.05.2027 mit Edelweiss Air)
 * **Reisende:** Vater, Mutter, Tochter & Sohn

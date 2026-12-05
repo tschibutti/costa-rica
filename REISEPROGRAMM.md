@@ -1,5 +1,7 @@
 # Definitives Reiseprogramm – Costa Rica Familienreise 2027
 
+> 🗺️ **[Gesamte Costa-Rica-Route auf Google Maps anzeigen (Station 1 bis 7 + Flughafen SJO)](https://www.google.com/maps/dir/?api=1&origin=Buena+Vista+Chic+Hotel+Alajuela+Costa+Rica&waypoints=Cala+Lodge+Monteverde+Costa+Rica%7CLocanda+Samara+Beach+Samara+Costa+Rica%7CHotel+Hacienda+Guachipelin+Costa+Rica%7CHotel+Los+Lagos+Spa+Resort+La+Fortuna+Costa+Rica%7CSelva+Verde+Lodge+Sarapiqui+Costa+Rica%7CHotel+y+Club+Punta+Leona+Garabito+Costa+Rica&destination=Juan+Santamaria+International+Airport+Alajuela+Costa+Rica&travelmode=driving)**
+
 * **Reisezeitraum:** 19. April 2027 bis 18. Mai 2027 (29 Tage / 28 Nächte vor Ort; Rückflug am 17.05.2027 um 18:50 Uhr ab SJO, Ankunft in der Schweiz am 18.05.2027)
 * **Reisende:** Vater, Mutter, Tochter & Sohn
 * **Status-Labels bei der Verpflegung (Morgen / Abend):**
@@ -42,7 +44,7 @@
         • 133 km | <strong>Familien-Reisedauer: 3 Std. 50 Min.</strong><br>
         • <em>Hinweis:</em> Morgens Mietwagen-Übernahme in Alajuela (+30–45 Min.). Zuerst guter Asphalt, danach steile und kurvige Bergstrasse (SUV/4x4 ideal; bei Tageslicht fahren).
       </td>
-      <td><em>Offen</em></td>
+      <td>Verpflegungsstopp: Raum Esparza / Miramar</td>
     </tr>
     <tr>
       <td><strong>Station 2</strong></td>
@@ -74,7 +76,7 @@
         • 137 km | <strong>Familien-Reisedauer: 3 Std. 45 Min.</strong><br>
         • <em>Hinweis:</em> Zuerst guter Asphalt, letzte 10 km unbefestigte Schotterpiste zur Hacienda (4x4 hilfreich).
       </td>
-      <td><em>Offen</em></td>
+      <td>• <strong><code>[empfehlung]</code></strong> Kurzer Kultur-Stopp im <strong>Töpferdorf Guaitil</strong><br>• Verpflegungsstopp: Liberia (<em>Café Europa / Pan Alemán</em>)</td>
     </tr>
     <tr>
       <td><strong>Station 4</strong></td>
@@ -90,7 +92,7 @@
         • 132 km | <strong>Familien-Reisedauer: 4 Std.</strong><br>
         • <em>Hinweis:</em> Anfangs Schotter ab Hacienda, danach guter Asphalt; rund um den Arenalsee kurvig.
       </td>
-      <td><em>Offen</em></td>
+      <td>• <strong><code>[empfehlung]</code></strong> Kurzer Stopp am <strong>Wasserfall Llanos de Cortés</strong> (Bagaces)<br>• Verpflegungsstopp: Nuevo Arenal (<em>Café &amp; Macadamia</em>)</td>
     </tr>
     <tr>
       <td><strong>Station 5</strong></td>
@@ -106,7 +108,7 @@
         • 82 km | <strong>Familien-Reisedauer: 2 Std. 10 Min.</strong><br>
         • <em>Hinweis:</em> Kürzeste Etappe; durchgehend gut asphaltiert, vereinzelt langsame Agrar-LKWs.
       </td>
-      <td>• <strong><code>[empfehlung]</code></strong> Kurzer Stopp an der Leguan-Brücke bei Muelle de San Carlos (Grüne Leguane am Flussufer)</td>
+      <td>• <strong><code>[empfehlung]</code></strong> Kurzer Stopp an der <strong>Leguan-Brücke bei Muelle de San Carlos</strong> (<em>Centro Turístico Las Iguanas</em>)</td>
     </tr>
     <tr>
       <td><strong>Station 6</strong></td>
@@ -122,12 +124,12 @@
         • 152 km | <strong>Familien-Reisedauer: 4 Std. 45 Min.</strong><br>
         • <em>Hinweis:</em> Durchgehend asphaltiert über die Bergstrasse Richtung Zentraltal und weiter an den Pazifik; Berufsverkehr im Zentraltal meiden (vormittags starten).
       </td>
-      <td><em>Offen</em></td>
+      <td>Verpflegungsstopp: La Garita (<em>Las Delicias del Maíz</em>) oder Orotina</td>
     </tr>
     <tr>
       <td><strong>Station 7</strong></td>
       <td><strong>Tag 25–29</strong><br>13.05. – 17.05.2027<br><em>(4 Nächte)</em></td>
-      <td><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Punta+Leona+Costa+Rica">Punta Leona</a></strong><br><code>Strand</code><br><strong>30 °C</strong></td>
+      <td><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+y+Club+Punta+Leona+Garabito+Costa+Rica">Punta Leona</a></strong><br><code>Strand</code><br><strong>30 °C</strong></td>
       <td><em>Offen</em></td>
       <td><em>Offen</em></td>
       <td><em>Offen</em></td>
@@ -138,7 +140,7 @@
         • 77 km | <strong>Familien-Reisedauer: 2 Std.</strong><br>
         • <em>Hinweis:</em> Durchgehend gut asphaltierte Autobahn bis zum Flughafen; zusätzlich 30–45 Min. für Mietwagen-Rückgabe einplanen (Abflug 18:50 Uhr).
       </td>
-      <td><em>Offen (bewusst ohne Aktivität wegen Rückflug)</em></td>
+      <td><strong>Kein Programm, nur Fahrt</strong></td>
     </tr>
     <tr>
       <td><strong>Abreise</strong></td>
