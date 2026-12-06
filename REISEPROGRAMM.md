@@ -152,3 +152,57 @@
     </tr>
   </tbody>
 </table>
+
+---
+
+## Varianten-Vergleich zur Verifikation mit dem lokalen Anbieter
+
+Alle drei Varianten umfassen exakt **7 Stationen auf 28 Nächte** (19.04. – 17.05.2027, Rückflug am 17.05.2027 um **18:50 Uhr** ab SJO). Alle angegebenen Zeitwerte sind realistische **Familien-Reisedauern** inkl. Puffer.
+
+### Direkter Vergleich (Variante IST vs. Variante B vs. Variante C)
+
+| Kriterium | **Variante IST** *(Punta Leona – siehe Tabelle oben)* | **Variante B** *(wie IST, nur Cahuita statt Punta Leona)* | **Variante C** *(Karibik zuerst + Rincón, Start Orosi-Tal)* |
+| :--- | :--- | :--- | :--- |
+| **Route (7 Stationen)** | 1. Alajuela (2N) → 2. Monteverde (3N) → 3. Sámara (5N) → 4. Rincón (4N) → 5. La Fortuna (5N) → 6. Sarapiquí (5N) → **7. Punta Leona (4N)** → SJO | 1. Alajuela (2N) → 2. Monteverde (3N) → 3. Sámara (5N) → 4. Rincón (4N) → 5. La Fortuna (5N) → 6. Sarapiquí (5N) → **7. Cahuita (4N)** → SJO | Flughafen SJO *(Privattransfer)* → **1. Orosi-Tal (2N)** *(Privattransfer)* → **2. Cahuita (4N)** *(Übernahme Auto)* → 3. Sarapiquí (5N) → 4. La Fortuna (5N) → 5. Rincón (4N) → 6. Sámara (5N) → 7. Monteverde (3N) → SJO |
+| **Self-Drive-Distanz** | **855 km** | **1'021 km** | **811 km** *(ab Cahuita, 6 Etappen)* |
+| **Self-Drive-Reisedauer** | **24 Std. 45 Min.** | **27 Std. 10 Min.** | **22 Std. 10 Min.** *(ab Cahuita, 6 Etappen)* |
+| **Gesamt ab/bis SJO** *(inkl. Transfers)* | **855 km** *(+ 11 km SJO → Alajuela)* | **1'021 km** *(+ 11 km SJO → Alajuela)* | **1'050 km \| 28 Std. 25 Min.** *(inkl. 2 Privattransfers: 239 km \| 6 Std. 15 Min.)* |
+| **Längste Einzeletappe** | `Sarapiquí → Punta Leona`: **4 Std. 45 Min.** | `Cahuita → SJO`: **5 Std.** *(am Abflugtag)* | Privattransfer `Orosi-Tal → Cahuita`: **4 Std. 30 Min.** \| Self-Drive `Sámara → Monteverde`: **4 Std. 15 Min.** |
+| **Abreisetag Tag 29 bis SJO** | **2 Std.** | **5 Std.** *(Pass-Risiko abklären)* | **3 Std. 50 Min.** |
+
+---
+
+### Variante B: Karibik am Schluss (wie Variante IST, nur Cahuita statt Punta Leona)
+
+> 🗺️ **[Route Variante B auf Google Maps anzeigen (Station 1 bis 7 Cahuita + Flughafen SJO)](https://www.google.com/maps/dir/?api=1&origin=Buena+Vista+Chic+Hotel+Alajuela+Costa+Rica&waypoints=Cala+Lodge+Monteverde+Costa+Rica%7CLocanda+Samara+Beach+Samara+Costa+Rica%7CHotel+Hacienda+Guachipelin+Costa+Rica%7CHotel+Los+Lagos+Spa+Resort+La+Fortuna+Costa+Rica%7CSelva+Verde+Lodge+Sarapiqui+Costa+Rica%7CParque+Nacional+Cahuita+Entrada+Playa+Blanca+Costa+Rica&destination=Juan+Santamaria+International+Airport+Alajuela+Costa+Rica&travelmode=driving)**
+
+* **Station 1 bis Station 6** (inkl. aller fixierten Hotels, Verpflegung, Programme und Fahrzeiten bis Tag 25) sind **100 % identisch** mit Variante IST.
+* **Geänderte Positionen ab Tag 25:**
+  * 🚗 **Fahrt Tag 25 (13.05.2027): Puerto Viejo de Sarapiquí → Cahuita** — **185 km | 4 Std. 10 Min.** *(durchgehend asphaltiert durch das Tiefland bis an die Karibikküste)*
+  * **Station 7 (Tag 25–29 | 13.05. – 17.05.2027 | 4 Nächte):** **[Cahuita](https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Cahuita+Entrada+Playa+Blanca+Costa+Rica)** (`Strand`, **30 °C**) — Hotel, Verpflegung und Programm *Offen*
+  * 🚗 **Fahrt Tag 29 (17.05.2027): Cahuita → Flughafen SJO** — **210 km | 5 Std.** *(früh starten wegen Pass- & Verkehrsrisiko; Abflug 18:50 Uhr)* — **Kein Programm, nur Fahrt**
+
+---
+
+### Variante C: Karibik zuerst mit Rincón (Start Orosi-Tal & 2-Etappen-Privattransfer)
+
+> 🗺️ **[Route Variante C auf Google Maps anzeigen (SJO → Orosi-Tal → Cahuita → … → SJO)](https://www.google.com/maps/dir/?api=1&origin=Juan+Santamaria+International+Airport+Alajuela+Costa+Rica&waypoints=Iglesia+Colonial+de+Orosi+Cartago+Costa+Rica%7CParque+Nacional+Cahuita+Entrada+Playa+Blanca+Costa+Rica%7CSelva+Verde+Lodge+Sarapiqui+Costa+Rica%7CHotel+Los+Lagos+Spa+Resort+La+Fortuna+Costa+Rica%7CHotel+Hacienda+Guachipelin+Costa+Rica%7CLocanda+Samara+Beach+Samara+Costa+Rica%7CCala+Lodge+Monteverde+Costa+Rica&destination=Juan+Santamaria+International+Airport+Alajuela+Costa+Rica&travelmode=driving)**
+
+**Kompakte Übersicht:**
+Flughafen SJO *(Privattransfer)* → **1. Orosi-Tal (2N)** *(Privattransfer)* → **2. Cahuita (4N)** *(Übernahme Auto)* → **3. Sarapiquí (5N)** → **4. La Fortuna (5N)** → **5. Rincón de la Vieja (4N)** → **6. Sámara (5N)** → **7. Monteverde (3N)** → Flughafen SJO
+
+* 🚐 **Transfer Tag 1 (19.04.2027): Flughafen SJO → Orosi-Tal** *(Privattransfer)* — **54 km | 1 Std. 45 Min.**
+* **Station 1 (Tag 1–3 | 19.04. – 21.04.2027 | 2 Nächte):** **[Orosi-Tal](https://www.google.com/maps/search/?api=1&query=Iglesia+Colonial+de+Orosi+Cartago+Costa+Rica)** (`Ankommen, Natur`, **24 °C**) — Hotel *Offen*
+* 🚐 **Transfer Tag 3 (21.04.2027): Orosi-Tal → Cahuita** *(Privattransfer)* — **185 km | 4 Std. 30 Min.**
+* **Station 2 (Tag 3–7 | 21.04. – 25.04.2027 | 4 Nächte):** **[Cahuita](https://www.google.com/maps/search/?api=1&query=Parque+Nacional+Cahuita+Entrada+Playa+Blanca+Costa+Rica)** (`Strand`, **30 °C**) — Hotel *Offen* *(kein Auto vor Ort nötig; spart 4 Miettage)*
+* 🚗 **Fahrt Tag 7 (25.04.2027): Cahuita → Puerto Viejo de Sarapiquí** *(Übernahme Auto in Cahuita)* — **185 km | 4 Std. 10 Min.**
+* **Station 3 (Tag 7–12 | 25.04. – 30.04.2027 | 5 Nächte):** Puerto Viejo de Sarapiquí (`Regenwald`, **30 °C**) — *Selva Verde Lodge*
+* 🚗 **Fahrt Tag 12 (30.04.2027): Puerto Viejo de Sarapiquí → La Fortuna / Arenal** — **82 km | 2 Std. 10 Min.**
+* **Station 4 (Tag 12–17 | 30.04. – 05.05.2027 | 5 Nächte):** La Fortuna / Arenal (`Thermalquellen`, **28 °C**) — *Hotel Los Lagos Spa & Resort*
+* 🚗 **Fahrt Tag 17 (05.05.2027): La Fortuna / Arenal → Rincón de la Vieja** — **132 km | 4 Std.**
+* **Station 5 (Tag 17–21 | 05.05. – 09.05.2027 | 4 Nächte):** Rincón de la Vieja (`Cowboy-Ranch, Thermalquellen`, **29 °C**) — *Hotel Hacienda Guachipelín*
+* 🚗 **Fahrt Tag 21 (09.05.2027): Rincón de la Vieja → Sámara** — **137 km | 3 Std. 45 Min.**
+* **Station 6 (Tag 21–26 | 09.05. – 14.05.2027 | 5 Nächte):** Sámara (`Strand`, **31 °C**) — *Locanda Sámara Beach*
+* 🚗 **Fahrt Tag 26 (14.05.2027): Sámara → Santa Elena / Monteverde** — **142 km | 4 Std. 15 Min.**
+* **Station 7 (Tag 26–29 | 14.05. – 17.05.2027 | 3 Nächte):** Santa Elena / Monteverde (`Regenwald`, **21 °C**) — *Cala Lodge*
+* 🚗 **Fahrt Tag 29 (17.05.2027): Santa Elena / Monteverde → Flughafen SJO** — **133 km | 3 Std. 50 Min.** *(Abflug 18:50 Uhr)* — **Kein Programm, nur Fahrt**

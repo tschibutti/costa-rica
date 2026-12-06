@@ -12,72 +12,32 @@
 
 ## 1. Entscheidungen und Wünsche
 
-Aus unserer Analyse und dem Decision Log sind folgende Entscheide und Rahmenbedingungen für das definitive Reiseprogramm ([`REISEPROGRAMM.md`](./REISEPROGRAMM.md)) gesetzt:
+Für das definitive Reiseprogramm ([`REISEPROGRAMM.md`](./REISEPROGRAMM.md)) gelten folgende Rahmenbedingungen und Entscheide:
 
-* **Definitive 7-Stationen-Route (Modell C – 28 Nächte, 100 % malariafrei & entspanntes Tempo):**
-  * Um mehr Ruhe für die Familie ins Programm zu bringen, Malaria-Fokusgebiete zu meiden und gleichzeitig zweimal Strand zu erleben, reisen wir über genau **7 Stationen** (mit 2 bis 5 Nächten pro Ort, total 855 km):
-    * **Station 1 (2 Nächte | 19.04. – 21.04.):** Alajuela (`Ankommen, Pool`) – **Fixiert:** [Buena Vista Chic Hotel](https://www.hotelbuenavistacr.com/) (`Pool`) inkl. Ausflugsempfehlung *La Paz Waterfall Gardens*
-    * **Station 2 (3 Nächte | 21.04. – 24.04.):** Santa Elena / Monteverde (`Regenwald`) – **Fixiert:** [Cala Lodge](https://calalodge.com/) (Abendessen im nahen Santa Elena direkt nach dem Indoor-Nachmittagsprogramm)
-    * **Station 3 (5 Nächte | 24.04. – 29.04.):** Sámara (`Strand`) – **Fixiert:** [Locanda Sámara Beach](https://www.locandasamarabeach.com/) (`Family Bungalow mit A/C`, `Pool` & eigene Pizzeria direkt am Strand)
-    * **Station 4 (4 Nächte | 29.04. – 03.05.):** Rincón de la Vieja (`Cowboy-Ranch, Thermalquellen`) – **Fixiert (4 Nächte):** [Hotel Hacienda Guachipelín](https://www.guachipelin.com/) (`Pool`)
-    * **Station 5 (5 Nächte | 03.05. – 08.05.):** La Fortuna / Arenal (`Thermalquellen`) – **Fixiert:** [Hotel Los Lagos Spa & Resort](https://www.hotelloslagos.com/) (`Pool` & 8 Thermalbecken)
-    * **Station 6 (5 Nächte | 08.05. – 13.05.):** Puerto Viejo de Sarapiquí (`Regenwald`) – **Fixiert:** [Selva Verde Lodge](https://www.selvaverde.com/) (`Pool (ggf. kühl)`, Zimmertyp pendent: *Sarapiquí Standard* vs. *Rainforest Bungalow*)
-    * **Station 7 (4 Nächte | 13.05. – 17.05.):** Punta Leona (`Strand`) – Ruhiger, weisser Dschungel-Strandabschluss direkt am Zentralpazifik *(Hotel, Verpflegung & Programm noch offen)*
-* **Verzicht auf die Stadt San José (Station 1 im Grünen fixiert):**
-  * Wir verzichten komplett auf den Aufenthalt mitten in der Innenstadt von San José ([Hotel Aranjuez](https://www.hotelaranjuez.com/)). Stattdessen übernachten wir nach der Landung für **2 Nächte** im **[Buena Vista Chic Hotel](https://www.hotelbuenavistacr.com/)** in Alajuela (solar-beheizter Pool, Kaffeeplantage, Restaurant) und übernehmen den Mietwagen an Tag 3 direkt dort.
-* **Bewusster Verzicht auf Südkaribik, Manuel Antonio, Caño Negro & Río Celeste:**
-  * *Puerto Viejo de Talamanca* und *Caño Negro* (Kanton Los Chiles nahe Nicaragua) entfallen komplett, um lange Fahrten sowie aktuelle Malaria-Fokusgebiete zu vermeiden.
-  * *Manuel Antonio* (inkl. *Río Tárcoles*) entfällt wegen des starken Touristenaufkommens und langer Umwege; stattdessen fahren wir von Station 1 (Alajuela) direkt nach Monteverde (Station 2).
-  * Der *Río Celeste Wasserfall* im Nationalpark Tenorio (rund 250 steile, oft matschige Treppenstufen) wird komplett gestrichen.
-* **2× Meer mit minimaler Fahrzeit am Abreisetag (Sámara + Punta Leona):**
-  * Nach **5 Nächten** in **Sámara** (geschützte Riff-Bucht + Kokospalmen-Nachbarstrand *Playa Carrillo*) und 14 Tagen voller Cowboy-Ranch, Vulkan-Thermalquellen und tiefgrünem Regenwald rundet **Punta Leona** (4 Nächte, weisser Sandstrand *Playa Blanca*, Küsten-Regenwald & wilde Hellrote Aras) die Reise perfekt ab.
-  * Am Abreisetag (Tag 29, 17.05.2027, **Rückflug um 18:50 Uhr ab SJO**) dauert die direkte Fahrt ab Punta Leona zum Flughafen SJO inkl. Familien-Puffer nur **2 Std.** (über die gut ausgebaute Autobahn, ohne Passstrassen-Risiko).
-* **Wetteroptimierte Routen-Reihenfolge (im Uhrzeigersinn für April/Mai):**
-  * Ende April geniessen wir im trockeneren Nordwesten (*Monteverde*, *Sámara*, *Rincón de la Vieja*) noch das Ende der Trockenzeit; im Mai erleben wir die sattgrünen Regenwald- und Vulkanregionen (*La Fortuna*, *Sarapiquí*) sowie sonnige Strand-Vormittage in *Punta Leona*.
-* **Zwei abwechslungsreiche Fluss-Touren im Norden:**
-  * **Station 5 (La Fortuna):** `[empfehlung]` Ruhiger «Safari Float» im Schlauchboot (ohne Motor) auf dem Río Peñas Blancas (Faultiere, Affen & Tukane)
-  * **Station 6 (Sarapiquí):** `[empfehlung]` Dschungel-Bootstour auf dem Río Sarapiquí (grosse Flusskrokodile, Riesenleguane, Brüllaffen & Wasservögel)
-  * Ergänzt auf der kurzen Fahrt dazwischen (Tag 20) durch einen kurzen Stopp an der **Leguan-Brücke bei Muelle de San Carlos**.
-* **Entspannter Tagesrhythmus (Maximal 1 Hauptprogramm pro Tag):**
-  * Hauptaktivitäten finden konsequent **vormittags** statt (ca. 07:30–09:00 Uhr, wenn die Kinder ausgeruht sind und bevor am Nachmittag Mai-Schauer einsetzen). Der Nachmittag bleibt frei für Pool, Thermalquellen, Strand oder Erholung – in Monteverde ergänzt durch nahegelegene Indoor-Highlights (*Frog Pond*, *Butterfly Gardens*, *Bat Jungle*) mit anschliessendem frühen Abendessen in Santa Elena.
-* **Familien-Highlight Pferdereiten (am Strand & auf der Cowboy-Ranch):**
-  * Sowohl in **Sámara** (privater Familien-Strandausritt im Schritt) als auch auf der **Hacienda Guachipelín in Rincón de la Vieja** (Cowboy-Ranchritt) ist geführtes Pferdereiten als `[empfehlung]` eingeplant.
-* **Mückenschutz zwingend – Klimatisierung optional (echtes Regenwald-Feeling & warme Thermalquellen):**
-  * Eine Klimaanlage (`A/C`) ist nicht überall zwingend, ein zuverlässiger **Mückenschutz (lückenlose Insektengitter an Fenstern und Türen bzw. Moskitonetze)** hingegen schon. Im warmen Küstenklima von Sámara wählen wir im *Locanda Sámara Beach* gezielt den **Family Bungalow mit A/C**.
-* **Gezielte Hotel-Upgrades nach Preis-Leistungs-Verhältnis:**
-  * Unser Fokus liegt auf familienfreundlichen Lodges mit gutem Standard, warmen Bademöglichkeiten, gutem Mückenschutz und unkompliziertem Abendessen (wie den bereits fixierten Upgrades [Buena Vista Chic Hotel](https://www.hotelbuenavistacr.com/) und [Hotel Los Lagos Spa & Resort](https://www.hotelloslagos.com/)).
+* **Genau 7 Stationen auf 28 Nächte:** Ruhiges, kindergerechtes Reisetempo ohne hektische Kurzstopps (Rückflug am 17.05.2027 um 18:50 Uhr ab SJO).
+* **Gezielte Streichungen:** Kein Aufenthalt in der Innenstadt von San José; bewusster Verzicht auf *Manuel Antonio* (zu touristisch), *Caño Negro* (Malaria-Fokusgebiet im Norden) und den *Río Celeste Wasserfall* (250 steile Treppen).
+* **Zweimal Meer & Karibik-Option offen:** Neben *Sámara* am Pazifik wünschen wir einen zweiten Strand-Aufenthalt – die finale Wahl zwischen *Punta Leona* (Variante IST) und *Cahuita* an der Karibik (Variante B / C) klären wir gemeinsam mit dem lokalen Anbieter ab (siehe alle 3 Varianten in [`REISEPROGRAMM.md`](./REISEPROGRAMM.md)).
+* **Entspannter Tagesrhythmus:** Maximal 1 Hauptprogramm pro Tag (bevorzugt vormittags wegen nachmittäglicher Mai-Schauer); Nachmittage frei für Pool, Thermalquellen, Strand oder Erholung.
+* **Unterkünfte & Mückenschutz:** Familienfreundlicher guter Standard (kein Luxus), mit etwas Budget-Spielraum für sinnvolle Preis-Leistungs-Upgrades. **Lückenloser Mückenschutz (Insektengitter / Moskitonetze) ist zwingend**; Klimatisierung ist nicht überall notwendig – authentisches Regenwald-Feeling ist ausdrücklich erwünscht.
+* **Verpflegungs-Konzept:** Frühstück immer inbegriffen; abends nach Möglichkeit unkompliziert direkt im Hotel oder in unmittelbarer Nähe, um lange Nachtfahrten ab 18:00 Uhr zu vermeiden.
 
 ---
 
 ## 2. Wichtige Fragen (Abklärung mit dem Reiseveranstalter)
 
-Folgende Punkte und Fragen aus dem Decision Log klären wir für die Programm-Anpassung ab:
+Für die nächste Rücksprache mit dem lokalen Reiseanbieter stehen folgende 6 Punkte im Fokus:
 
-### A. Route & Programm-Umstellung
-1. **Umstellung auf die definitive 7-Stationen-Route (Modell C – 28 Nächte):**
-   * Lässt sich unser Programm auf die gewünschte Reihenfolge **Station 1: Alajuela (2N) $\rightarrow$ Station 2: Santa Elena / Monteverde (3N) $\rightarrow$ Station 3: Sámara (5N) $\rightarrow$ Station 4: Rincón de la Vieja (4N) $\rightarrow$ Station 5: La Fortuna (5N) $\rightarrow$ Station 6: Puerto Viejo de Sarapiquí (5N) $\rightarrow$ Station 7: Punta Leona (4N)** umstellen (unter Wegfall von *San José City*, *Puerto Viejo de Talamanca*, *Manuel Antonio*, *Caño Negro* und *NP Tenorio / Río Celeste*)?
-2. **Korrekturen, Ergänzungen & Vorschlag für Station 7 (Punta Leona):**
-   * **Sámara (Delfintour & Pferdeausritt):** Im Tagesplan steht als Überschrift *«Delfinbeobachtung & Schnorcheln»*, im hinterlegten Baustein ist aber *«Samara Adventure Company Horseback Carrillo»* verknüpft. Bitte sauber trennen: (1) vormittägliche **Delfin-Bootstour** (ohne Hochsee-Schnorcheln), (2) zusätzlich ein **privater Familien-Strandausritt im Schritt** (mit Führstrick/Mitreiten) sowie (3) **The Ara Project (Punta Islita)** als Ersatz für *Ara Manzanillo*.
-   * **Station 7 (Punta Leona – 4 Nächte, 13.05. – 17.05.2027):** Bitte um familienfreundlichen Hotel-Vorschlag direkt bei *Playa Blanca* / *Punta Leona* (inkl. Pool, ruhigem Strandzugang, Insektengittern und Restaurant vor Ort).
-   * **Privat vs. Gruppe:** Sind die geführten Touren (z. B. *Curi-Cancha*, *Delfintour*, *Río Sarapiquí Bootstour*) als **private Touren für unsere Familie** oder als Gruppentouren geplant?
-
-### B. Unterkünfte: Mückenschutz, Bettkonfiguration, Zimmertypen & Nachtessen
-3. **Einschätzung bezüglich Mückenschutz (Insektengitter / Moskitonetze):**
-   * Könnt ihr für alle geplanten Zimmerkategorien prüfen und bestätigen, dass der Mückenschutz (lückenlose Insektengitter an Fenstern und Türen bzw. Moskitonetze) bei allen Schlafplätzen für Vater, Mutter, Tochter und Sohn dicht und intakt ist?
-4. **Bettkonfiguration für 4 Personen («Double» im Programm) & A/C in Sámara:**
-   * Bei mehreren Hotels steht im Programm hinter der Zimmerkategorie `(Double)`. Bitte bestätigen, dass wir überall **echte Betten für 4 Personen** (mind. 2 breite Queen-Betten oder 1 King + 2 Einzelbetten) haben.
-   * **Locanda Sámara Beach (Station 3):** Bitte gezielt einen ruhigen **Family Bungalow mit Klimaanlage (`A/C`)** (abseits der Strasse) bestätigen.
-5. **Zimmertyp-Abklärung Selva Verde Lodge (Station 6, 5 Nächte):**
-   * Wie hoch ist das genaue Preisdelta im Mai (inkl. 2 Kinder) zwischen **Sarapiquí Standard Room** (flach direkt bei Fluss, Pool & Restaurant, offene Gitter, ohne A/C) und **Rainforest Bungalow** (ruhiger & mit A/C, aber 10–15 Min. Hügelweg mit Treppen)? Und lassen sich bei den Standard Rooms ruhige Zimmer abseits von Gruppen/Strasse reservieren?
-6. **Inkludierung des Nachtessens (Halbpension) & Abendrestaurants vor Ort:**
-   * In welchen der fixierten Unterkünfte mit eigenem Restaurant (**Buena Vista Chic**, **Hacienda Guachipelín**, **Hotel Los Lagos**, **Selva Verde Lodge**) lässt sich das Nachtessen (Halbpension) direkt vorab inkludieren oder unkompliziert à la carte im Hotel einnehmen? *(In der **Cala Lodge** essen wir bewusst im nahen Santa Elena nach dem Nachmittagsprogramm; im **Locanda Sámara Beach** direkt in der hauseigenen Strand-Pizzeria oder im Dorf.)*
-
-### C. Mietwagen (Adobe Rent a Car) & Versicherungsdetails
-7. **Mietwagen-Übernahme in Alajuela & genaue Versicherungsdeckung:**
-   * Die Mietwagen-Übernahme an Tag 3 (21.04.2027) soll neu direkt beim **[Buena Vista Chic Hotel](https://www.hotelbuenavistacr.com/) in Alajuela** erfolgen (statt im *Hotel Aranjuez* in San José); Rückgabe bleibt am 17.05.2027 bei der Adobe-Agentur am Flughafen SJO (Abflug **18:50 Uhr**).
-   * Ist unter *«Obligatorische Versicherungen inbegriffen»* bereits das **Vollkasko-Paket ohne Selbstbehalt (`SPP / Extended Protection` inkl. Glas-, Reifen- und Unterbodenschäden)** enthalten oder die gesetzliche Basisversicherung (`PLI/TPL` + Basis-`CDW/LDW` mit Selbstbehalt)? Wie hoch ist die **Kaution** und was kostet ggf. das Upgrade auf `SPP` (für den Abgleich mit unseren Schweizer Versicherungen)?
-8. **Passende Kindersitze für Tochter & Sohn:**
-   * Bitte bei *Adobe Rent a Car* die exakt passenden Sitzgrössen für beide Kinder hinterlegen: 1× **Kindersitz mit 5-Punkt-Gurt** für den Sohn und 1× **Kindersitz / Sitzerhöhung mit hoher Rückenlehne** für die Tochter.
+1. **Wetter & Routenrichtung (19.04. – 17.05.2027):** Welche Routenrichtung (Pazifik zuerst vs. Karibik zuerst) ist im April/Mai wettertechnisch sinnvoller – insbesondere für **Sámara** und **Cahuita**?
+2. **Varianten-Check (IST vs. B vs. C):**
+   * Wie schätzt ihr die direkte Rückfahrt am Abreisetag **Cahuita → Flughafen SJO** (Variante B, Abflug 18:50 Uhr) bezüglich Pass-Risiko und Zeitpuffer ein?
+   * Ist bei **Variante C** ein Privattransfer in **zwei Etappen** (`SJO → Orosi-Tal → Cahuita`) mit anschliessender **Mietwagen-Übernahme erst in Cahuita** (spart 4 Miettage, da vor Ort kein Auto nötig) machbar und auch preislich sinnvoll?
+3. **Unterkünfte & Mückenschutz:**
+   * Bestätigung von **lückenlosen Insektengittern / Moskitonetzen** sowie **echter 4-Personen-Bettkonfiguration** in allen Unterkünften (in Sámara gezielt ruhiger *Family Bungalow mit A/C*).
+   * Preisdelta & Eignung bei der **Selva Verde Lodge** (*Sarapiquí Standard* vs. *Rainforest Bungalow*).
+   * Familienfreundliche Hotel-Vorschläge für **Station 7** (*Punta Leona* bzw. *Cahuita*) sowie für **Station 1** in Variante C (**Orosi-Tal**).
+4. **Verpflegung (Abendessen):** Bei welchen Unterkünften lässt sich das Abendessen (Halbpension) sinnvoll direkt vorab inkludieren?
+5. **Mietwagen & Versicherungen:** Exakter Deckungsumfang unter «obligatorische Versicherungen» (Vollkasko ohne Selbstbehalt vs. Basis + Kautionshöhe für den Abgleich mit Schweizer Policen), passende **2 Kindersitze** sowie Option auf frühere Übernahme bereits an **Tag 2** (für Ausflüge ab Alajuela).
+6. **Ausflüge & Korrekturen:** Bestätigung privater bzw. kindergerechter Führungen (u. a. *Curi-Cancha*, *Delfintour Sámara*, *privater Familien-Strandausritt Sámara*), Bereinigung des falschen Tour-Eintrags in Sámara sowie Streichung der entfallenden Touren.
 
 ---
 
