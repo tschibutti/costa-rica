@@ -2,7 +2,7 @@
 
 > 👉 **[Zum definitiven Reiseprogramm (Übersichtstabelle der 7 Stationen inkl. Fahrzeiten: `REISEPROGRAMM.md`)](./REISEPROGRAMM.md)**
 >
-> 🗺️ **[Gesamte Costa-Rica-Route auf Google Maps anzeigen (Station 1 bis 7 + Flughafen SJO)](https://www.google.com/maps/dir/?api=1&origin=Buena+Vista+Chic+Hotel+Alajuela+Costa+Rica&waypoints=Cala+Lodge+Monteverde+Costa+Rica%7CLocanda+Samara+Beach+Samara+Costa+Rica%7CHotel+Hacienda+Guachipelin+Costa+Rica%7CHotel+Los+Lagos+Spa+Resort+La+Fortuna+Costa+Rica%7CSelva+Verde+Lodge+Sarapiqui+Costa+Rica%7CHotel+y+Club+Punta+Leona+Garabito+Costa+Rica&destination=Juan+Santamaria+International+Airport+Alajuela+Costa+Rica&travelmode=driving)**
+> 🗺️ **[Gesamte Costa-Rica-Route auf Google Maps anzeigen (7 Stationen ab/bis Flughafen SJO)](https://www.google.com/maps/dir/?api=1&origin=Juan+Santamaria+International+Airport+Alajuela+Costa+Rica&waypoints=Villas+del+Caribe+Puerto+Viejo+de+Talamanca+Costa+Rica%7CSelva+Verde+Lodge+Sarapiqui+Costa+Rica%7CHotel+Los+Lagos+Spa+Resort+La+Fortuna+Costa+Rica%7CHotel+Hacienda+Guachipelin+Costa+Rica%7CLocanda+Samara+Beach+Samara+Costa+Rica%7CCala+Lodge+Monteverde+Costa+Rica&destination=Juan+Santamaria+International+Airport+Alajuela+Costa+Rica&travelmode=driving)**
 
 * **Reisezeitraum:** 19. April 2027 bis 18. Mai 2027 (29 Tage / 28 Nächte vor Ort; Rückflug am 17.05.2027 um 18:50 Uhr ab SJO, Ankunft in der Schweiz am 18.05.2027 mit Edelweiss Air)
 * **Reisende:** Vater, Mutter, Tochter & Sohn
@@ -14,30 +14,30 @@
 
 Für das definitive Reiseprogramm ([`REISEPROGRAMM.md`](./REISEPROGRAMM.md)) gelten folgende Rahmenbedingungen und Entscheide:
 
-* **Genau 7 Stationen auf 28 Nächte:** Ruhiges, kindergerechtes Reisetempo ohne hektische Kurzstopps (Rückflug am 17.05.2027 um 18:50 Uhr ab SJO).
-* **Gezielte Streichungen:** Kein Aufenthalt in der Innenstadt von San José; bewusster Verzicht auf *Manuel Antonio* (zu touristisch), *Caño Negro* (Malaria-Fokusgebiet im Norden) und den *Río Celeste Wasserfall* (250 steile Treppen).
-* **Zweimal Meer & Karibik-Option offen:** Neben *Sámara* am Pazifik wünschen wir einen zweiten Strand-Aufenthalt – die finale Wahl zwischen *Punta Leona* (Variante IST) und *Cahuita* an der Karibik (Variante B / C) klären wir gemeinsam mit dem lokalen Anbieter ab (siehe alle 3 Varianten in [`REISEPROGRAMM.md`](./REISEPROGRAMM.md)).
-* **Entspannter Tagesrhythmus:** Maximal 1 Hauptprogramm pro Tag (bevorzugt vormittags wegen nachmittäglicher Mai-Schauer); Nachmittage frei für Pool, Thermalquellen, Strand oder Erholung.
-* **Unterkünfte & Mückenschutz:** Familienfreundlicher guter Standard (kein Luxus), mit etwas Budget-Spielraum für sinnvolle Preis-Leistungs-Upgrades. **Lückenloser Mückenschutz (Insektengitter / Moskitonetze) ist zwingend**; Klimatisierung ist nicht überall notwendig – authentisches Regenwald-Feeling ist ausdrücklich erwünscht.
-* **Verpflegungs-Konzept:** Frühstück immer inbegriffen; abends nach Möglichkeit unkompliziert direkt im Hotel oder in unmittelbarer Nähe, um lange Nachtfahrten ab 18:00 Uhr zu vermeiden.
+* **Genau 7 Stationen auf 28 Nächte (Start an der Karibik):** Ruhiges, kindergerechtes Reisetempo ohne hektische Kurzstopps; Rückflug am 17.05.2027 um 18:50 Uhr ab SJO.
+* **Gezielte Streichungen:** Bewusster Verzicht auf *Manuel Antonio* (zu touristisch), *Caño Negro* (Malaria-Fokusgebiet im Norden), den *Río Celeste Wasserfall* (250 steile Treppen) und *Punta Leona*.
+* **Zweimal Meer:** Sowohl Karibikküste (*Puerto Viejo de Talamanca*) als auch Pazifikküste (*Sámara*) sind fest eingeplant.
+* **Ankommen (Station 1):** Hotel (San José oder Umgebung) sowie Anzahl Nächte (1 oder 2 Nächte) werden noch final fixiert.
+* **Mietwagen:** *Toyota RAV4* oder *Hyundai Tucson* (4x4 Automatik) sind beide in Ordnung; **kein GPS** (Navigation via Smartphone).
+* **Verpflegung:** Nur Frühstück inkludiert; Abendessen erfolgt spontan vor Ort gemäss Menü (im Hotel oder in unmittelbarer Nähe, ohne lange Nachtfahrten ab 18:00 Uhr).
+* **Entspannter Tagesrhythmus:** Maximal 1 Hauptprogramm pro Tag (bevorzugt vormittags); Nachmittage frei für Pool, Thermalquellen, Strand oder Erholung.
+* **Unterkünfte & Mückenschutz:** Familienfreundlicher guter Standard (kein Luxus) mit etwas Budget-Spielraum für sinnvolle Upgrades. **Lückenloser Mückenschutz (Insektengitter / Moskitonetze) ist zwingend**; Klimatisierung ist nicht überall notwendig – authentisches Regenwald-Feeling ist erwünscht.
 
 ---
 
 ## 2. Wichtige Fragen (Abklärung mit dem Reiseveranstalter)
 
-Für die nächste Rücksprache mit dem lokalen Reiseanbieter stehen folgende 6 Punkte im Fokus:
+Für die finale Abstimmung mit dem Reiseanbieter stehen folgende 3 Punkte im Fokus:
 
-1. **Wetter & Routenrichtung (19.04. – 17.05.2027):** Welche Routenrichtung (Pazifik zuerst vs. Karibik zuerst) ist im April/Mai wettertechnisch sinnvoller – insbesondere für **Sámara** und **Cahuita**?
-2. **Varianten-Check (IST vs. B vs. C):**
-   * Wie schätzt ihr die direkte Rückfahrt am Abreisetag **Cahuita → Flughafen SJO** (Variante B, Abflug 18:50 Uhr) bezüglich Pass-Risiko und Zeitpuffer ein?
-   * Ist bei **Variante C** ein Privattransfer in **zwei Etappen** (`SJO → Orosi-Tal → Cahuita`) mit anschliessender **Mietwagen-Übernahme erst in Cahuita** (spart 4 Miettage, da vor Ort kein Auto nötig) machbar und auch preislich sinnvoll?
-3. **Unterkünfte & Mückenschutz:**
+1. **Unterkünfte & Mückenschutz:**
    * Bestätigung von **lückenlosen Insektengittern / Moskitonetzen** sowie **echter 4-Personen-Bettkonfiguration** in allen Unterkünften (in Sámara gezielt ruhiger *Family Bungalow mit A/C*).
+   * Finale Wahl für **Station 1** (San José *Hotel Aranjuez* vs. Umgebung *Buena Vista Chic* sowie 1 oder 2 Nächte) und **Station 2** (*Villas del Caribe* vs. *La Kukula Lodge* inkl. A/C-Abklärung).
    * Preisdelta & Eignung bei der **Selva Verde Lodge** (*Sarapiquí Standard* vs. *Rainforest Bungalow*).
-   * Familienfreundliche Hotel-Vorschläge für **Station 7** (*Punta Leona* bzw. *Cahuita*) sowie für **Station 1** in Variante C (**Orosi-Tal**).
-4. **Verpflegung (Abendessen):** Bei welchen Unterkünften lässt sich das Abendessen (Halbpension) sinnvoll direkt vorab inkludieren?
-5. **Mietwagen & Versicherungen:** Exakter Deckungsumfang unter «obligatorische Versicherungen» (Vollkasko ohne Selbstbehalt vs. Basis + Kautionshöhe für den Abgleich mit Schweizer Policen), passende **2 Kindersitze** sowie Option auf frühere Übernahme bereits an **Tag 2** (für Ausflüge ab Alajuela).
-6. **Ausflüge & Korrekturen:** Bestätigung privater bzw. kindergerechter Führungen (u. a. *Curi-Cancha*, *Delfintour Sámara*, *privater Familien-Strandausritt Sámara*), Bereinigung des falschen Tour-Eintrags in Sámara sowie Streichung der entfallenden Touren.
+2. **Mietwagen & Versicherungen:**
+   * *Toyota RAV4* oder *Hyundai Tucson* (4x4 Automatik) **ohne GPS** und mit **2 passenden Kindersitzen**.
+   * **Detaillierte Versicherungs-Policy** per E-Mail für den Abgleich mit bestehenden Schweizer Policen.
+3. **Ausflüge:**
+   * Prüfen, bei welchen geführten Ausflügen **Privattouren** (möglichst am Anfang der Reise) sinnvoll und empfehlenswert sind.
 
 ---
 
