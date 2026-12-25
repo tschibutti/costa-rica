@@ -33,10 +33,10 @@
     <tr>
       <td><strong>Station 1</strong></td>
       <td><strong>Tag 1–3</strong><br>19.04. – 21.04.2027<br><em>(2 Nächte)</em></td>
-      <td><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=San+Jose+Costa+Rica">San José / Umgebung</a></strong><br><code>Ankommen, Pool</code><br><strong>26 °C</strong></td>
-      <td><em>Offen</em><br>Optionen: <strong><a href="https://www.hotelaranjuez.com/">Hotel Aranjuez</a></strong> <em>(Wetu)</em> <em>oder</em> <strong><a href="https://www.hotelbuenavistacr.com/">Buena Vista Chic Hotel</a></strong> (<code>Pool</code>)</td>
-      <td>• <strong>Morgen:</strong> <code>[inkludiert]</code><br>• <strong>Abend:</strong> <code>[Hotel]</code> <em>(Buena Vista Chic)</em> / <code>[Restaurant]</code> <em>(Hotel Aranjuez)</em></td>
-      <td>• <code>[geplant]</code> Transfer SJO<br>• <code>[spontan]</code> <strong>Baden</strong> Hotel-Pool <em>(bei Buena Vista Chic)</em><br>• <code>[spontan]</code> <strong>Hiking</strong> Kaffeeplantage-Spaziergang <em>(bei Buena Vista Chic)</em></td>
+      <td><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=San+Jose+Costa+Rica">San José / Umgebung</a></strong><br><code>Ankommen</code><br><strong>26 °C</strong></td>
+      <td><em>Offen</em></td>
+      <td><em>Offen</em></td>
+      <td>• <code>[geplant]</code> Transfer SJO<br>• <code>[spontan]</code> <strong>Hiking</strong> Kaffeeplantage <em>(Idee)</em></td>
     </tr>
     <tr>
       <td colspan="5">
@@ -52,7 +52,7 @@
       <td><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Playa+Chiquita+Puerto+Viejo+de+Talamanca+Costa+Rica">Puerto Viejo de Talamanca</a></strong><br><code>Strand</code><br><strong>30 °C</strong></td>
       <td><em>Offen</em><br>Optionen: <strong><a href="https://www.villasdelcaribe.com/">Villas del Caribe Beach Hotel</a></strong> <em>(Wetu)</em> <em>oder</em> <strong><a href="https://www.lakukulalodge.com/">La Kukula Lodge</a></strong><br><code>Pool</code></td>
       <td>• <strong>Morgen:</strong> <code>[inkludiert]</code><br>• <strong>Abend:</strong> <code>[Hotel]</code> <em>(Villas del Caribe)</em> / <code>[Restaurant]</code> <em>(La Kukula Lodge)</em></td>
-      <td>• <code>[geplant]</code> <strong>Hiking</strong> NP Cahuita<br>• <code>[empfehlung]</code> <strong>Refuge</strong> Jaguar Rescue Center<br>• <code>[spontan]</code> <strong>Baden</strong> Karibik-Strand &amp; Pool</td>
+      <td>• <code>[geplant]</code> <strong>Hiking</strong> NP Cahuita<br>• <code>[spontan]</code> <strong>Refuge</strong> Jaguar Rescue Center<br>• <code>[spontan]</code> <strong>Baden</strong> Karibik-Strand &amp; Pool</td>
     </tr>
     <tr>
       <td colspan="5">
@@ -84,7 +84,7 @@
       <td><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Los+Lagos+Spa+Resort+La+Fortuna+Costa+Rica">La Fortuna / Arenal</a></strong><br><code>Thermalquellen</code><br><strong>28 °C</strong></td>
       <td><strong><a href="https://www.hotelloslagos.com/">Hotel Los Lagos Spa &amp; Resort</a></strong><br><em>(Superior Room)</em><br><code>Pool</code></td>
       <td>• <strong>Morgen:</strong> <code>[inkludiert]</code><br>• <strong>Abend:</strong> <code>[Hotel]</code></td>
-      <td>• <code>[geplant]</code> <strong>Hiking</strong> Mistico Hängebrücken<br>• <code>[empfehlung]</code> <strong>Boots-Tour</strong> Safari Float Río Peñas Blancas<br>• <code>[empfehlung]</code> <strong>Kultur</strong> Don Olivo Chocolate &amp; Fruit<br>• <code>[spontan]</code> <strong>Hiking</strong> Bogarin Sloth Trail<br>• <code>[spontan]</code> <strong>Baden</strong> 8 Thermalbecken, Rutschen &amp; Tiergärten <em>(Hotel)</em></td>
+      <td>• <code>[geplant]</code> <strong>Hiking</strong> Mistico Hängebrücken<br>• <code>[empfehlung]</code> <strong>Boots-Tour</strong> Safari Float Río Peñas Blancas<br>• <code>[spontan]</code> <strong>Kultur</strong> Don Olivo Chocolate &amp; Fruit<br>• <code>[spontan]</code> <strong>Hiking</strong> Bogarin Sloth Trail<br>• <code>[spontan]</code> <strong>Baden</strong> 8 Thermalbecken, Rutschen &amp; Tiergärten <em>(Hotel)</em></td>
     </tr>
     <tr>
       <td colspan="5">
@@ -100,7 +100,7 @@
       <td><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Hacienda+Guachipelin+Costa+Rica">Rincón de la Vieja</a></strong><br><code>Cowboy-Ranch, Thermalquellen</code><br><strong>29 °C</strong></td>
       <td><strong><a href="https://www.guachipelin.com/">Hotel Hacienda Guachipelín</a></strong><br><em>(Superior Room)</em><br><code>Pool</code></td>
       <td>• <strong>Morgen:</strong> <code>[inkludiert]</code><br>• <strong>Abend:</strong> <code>[Hotel]</code></td>
-      <td>• <code>[geplant]</code> <strong>Hiking</strong> NP Rincón (<em>Las Pailas</em>)<br>• <code>[empfehlung]</code> <strong>Pferde</strong> Cowboy-Ranchritt<br>• <code>[spontan]</code> <strong>Baden</strong> Río Negro Thermen, Schlammbad &amp; Pool<br>• <code>[spontan]</code> <strong>Kultur</strong> Kühemelken im Stall &amp; Wasserfälle</td>
+      <td>• <code>[geplant]</code> <strong>Hiking</strong> NP Rincón (<em>Las Pailas</em>)<br>• <code>[spontan]</code> <strong>Pferde</strong> Cowboy-Ranchritt<br>• <code>[spontan]</code> <strong>Baden</strong> Río Negro Thermen, Schlammbad &amp; Pool<br>• <code>[spontan]</code> <strong>Kultur</strong> Kühemelken im Stall &amp; Wasserfälle</td>
     </tr>
     <tr>
       <td colspan="5">
@@ -116,7 +116,7 @@
       <td><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Locanda+Samara+Beach+Costa+Rica">Sámara</a></strong><br><code>Strand</code><br><strong>31 °C</strong></td>
       <td><strong><a href="https://www.locandasamarabeach.com/">Locanda Sámara Beach</a></strong><br><em>(Family Bungalow mit A/C)</em><br><code>Pool</code></td>
       <td>• <strong>Morgen:</strong> <code>[inkludiert]</code><br>• <strong>Abend:</strong> <code>[Hotel]</code> / <code>[Restaurant]</code></td>
-      <td>• <code>[geplant]</code> <strong>Boots-Tour</strong> Delfinbeobachtung<br>• <code>[empfehlung]</code> <strong>Pferde</strong> Familien-Strandausritt<br>• <code>[empfehlung]</code> <strong>Refuge</strong> The Ara Project<br>• <code>[spontan]</code> <strong>Baden</strong> Playa Sámara, Pool &amp; Playa Carrillo</td>
+      <td>• <code>[geplant]</code> <strong>Boots-Tour</strong> Delfinbeobachtung<br>• <code>[empfehlung]</code> <strong>Pferde</strong> Familien-Strandausritt<br>• <code>[spontan]</code> <strong>Refuge</strong> The Ara Project <em>(Punta Islita)</em><br>• <code>[spontan]</code> <strong>Baden</strong> Playa Sámara, Pool &amp; Playa Carrillo</td>
     </tr>
     <tr>
       <td colspan="5">
@@ -132,7 +132,7 @@
       <td><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Cala+Lodge+Monteverde+Costa+Rica">Santa Elena / Monteverde</a></strong><br><code>Regenwald</code><br><strong>21 °C</strong></td>
       <td><strong><a href="https://calalodge.com/">Cala Lodge</a></strong><br><em>(Junior Suite)</em></td>
       <td>• <strong>Morgen:</strong> <code>[inkludiert]</code><br>• <strong>Abend:</strong> <code>[Restaurant]</code> <em>(direkt im Anschluss an das Indoor-Programm in Santa Elena, danach zurück ins Hotel)</em></td>
-      <td>• <code>[geplant]</code> <strong>Hiking</strong> Curi-Cancha Reservat<br>• <code>[empfehlung]</code> <strong>Hiking</strong> Selvatura Hängebrücken<br>• <code>[spontan]</code> <strong>Refuge</strong> Frog Pond / Butterfly / Bat Jungle<br>• <code>[spontan]</code> <strong>Hiking</strong> Hotel-Waldpfade</td>
+      <td>• <code>[geplant]</code> <strong>Hiking</strong> Curi-Cancha Reservat<br>• <code>[spontan]</code> <strong>Hiking</strong> Selvatura Hängebrücken<br>• <code>[spontan]</code> <strong>Refuge</strong> Frog Pond / Butterfly / Bat Jungle<br>• <code>[spontan]</code> <strong>Hiking</strong> Hotel-Waldpfade</td>
     </tr>
     <tr>
       <td colspan="5">
@@ -176,7 +176,7 @@
     <tr>
       <td><strong>Station 2</strong></td>
       <td>Puerto Viejo de Talamanca</td>
-      <td>• <code>[geplant]</code> <strong>Hiking</strong> Geführte Wanderung im Nationalpark Cahuita (flacher, schattiger Küstenpfad mit Affen, Faultieren &amp; Strand)<br>• <code>[empfehlung]</code> <strong>Refuge</strong> Jaguar Rescue Center (Playa Chiquita – geführte Morgen-Tour, bitte vorreservieren)</td>
+      <td>• <code>[geplant]</code> <strong>Hiking</strong> Geführte Wanderung im Nationalpark Cahuita (flacher, schattiger Küstenpfad mit Affen, Faultieren &amp; Strand)</td>
     </tr>
     <tr>
       <td><strong>Station 3</strong></td>
@@ -186,22 +186,22 @@
     <tr>
       <td><strong>Station 4</strong></td>
       <td>La Fortuna / Arenal</td>
-      <td>• <code>[geplant]</code> <strong>Hiking</strong> Mistico Arenal Hanging Bridges (befestigte Kurzrunde vormittags)<br>• <code>[empfehlung]</code> <strong>Boots-Tour</strong> Ruhiger «Safari Float» im Schlauchboot (ohne Motor) auf dem Río Peñas Blancas (Faultiere, Affen &amp; Tukane)<br>• <code>[empfehlung]</code> <strong>Kultur</strong> Don Olivo Chocolate &amp; Fruit Tour (Tropenfrüchte, Kakao &amp; Zuckerrohr)</td>
+      <td>• <code>[geplant]</code> <strong>Hiking</strong> Mistico Arenal Hanging Bridges (befestigte Kurzrunde vormittags)<br>• <code>[empfehlung]</code> <strong>Boots-Tour</strong> Ruhiger «Safari Float» im Schlauchboot (ohne Motor) auf dem Río Peñas Blancas (Faultiere, Affen &amp; Tukane)</td>
     </tr>
     <tr>
       <td><strong>Station 5</strong></td>
       <td>Rincón de la Vieja</td>
-      <td>• <code>[geplant]</code> <strong>Hiking</strong> Eintritt Nationalpark Rincón de la Vieja (Rundweg <em>Las Pailas</em> zu den blubbernden Schlammlöchern)<br>• <code>[empfehlung]</code> <strong>Pferde</strong> Geführter Cowboy-Ranchritt auf der Hacienda (kindergerecht mit Führstrick / Mitreiten)</td>
+      <td>• <code>[geplant]</code> <strong>Hiking</strong> Eintritt Nationalpark Rincón de la Vieja (Rundweg <em>Las Pailas</em> zu den blubbernden Schlammlöchern)</td>
     </tr>
     <tr>
       <td><strong>Station 6</strong></td>
       <td>Sámara</td>
-      <td>• <code>[geplant]</code> <strong>Boots-Tour</strong> Vormittägliche Bootstour zur Delfinbeobachtung (ohne Hochsee-Schnorcheln)<br>• <code>[empfehlung]</code> <strong>Pferde</strong> Privater Familien-Strandausritt im Schritt (kindergerecht mit Führstrick / Mitreiten)<br>• <code>[empfehlung]</code> <strong>Refuge</strong> The Ara Project (Punta Islita – Grosse Soldatenaras &amp; Hellrote Aras im Freiflug)</td>
+      <td>• <code>[geplant]</code> <strong>Boots-Tour</strong> Vormittägliche Bootstour zur Delfinbeobachtung (ohne Hochsee-Schnorcheln)<br>• <code>[empfehlung]</code> <strong>Pferde</strong> Privater Familien-Strandausritt im Schritt (kindergerecht mit Führstrick / Mitreiten)</td>
     </tr>
     <tr>
       <td><strong>Station 7</strong></td>
       <td>Santa Elena / Monteverde</td>
-      <td>• <code>[geplant]</code> <strong>Hiking</strong> Geführte Natural History Tour im Curi-Cancha-Reservat (vormittags)<br>• <code>[empfehlung]</code> <strong>Hiking</strong> Selvatura Park Hängebrücken im Nebelwald (sicher eingezäunte Brücken, vormittags)</td>
+      <td>• <code>[geplant]</code> <strong>Hiking</strong> Geführte Natural History Tour im Curi-Cancha-Reservat (vormittags)</td>
     </tr>
   </tbody>
 </table>
