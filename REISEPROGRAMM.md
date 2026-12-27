@@ -8,11 +8,11 @@
   * **`[inkludiert]`**: In der Unterkunft inbegriffen
   * **`[Hotel]`**: Im hauseigenen Restaurant möglich
   * **`[Restaurant]`**: In der Nähe möglich
-* **Status-Labels beim Programm:**
+* **Status-Labels bei den Aktivitäten:**
   * **`[geplant]`**: Im Reiseprogramm gebuchter Ausflug (Reiseagent bucht)
   * **`[empfehlung]`**: Ausgewählte Zusatzaktivität (Reiseagent anfragen / buchen)
   * **`[spontan]`**: Direkt im Hotel oder vor Ort machbar / buchbar (wird nicht vom Reiseagenten gebucht)
-* **Programm-Kategorien:** `Hiking`, `Refuge`, `Boots-Tour`, `Baden`, `Kultur`, `Pferde`
+* **Aktivitäts-Kategorien:** `Hiking`, `Refuge`, `Boots-Tour`, `Baden`, `Kultur`, `Pferde`
 
 ---
 
@@ -26,7 +26,7 @@
       <th align="left">Region</th>
       <th align="left">Hotel</th>
       <th align="left">Verpflegung</th>
-      <th align="left">Programm</th>
+      <th align="left">Aktivitäten</th>
     </tr>
   </thead>
   <tbody>
@@ -155,14 +155,14 @@
 
 ---
 
-## Buchbares Programm für den Reiseveranstalter
+## Buchbare Aktivitäten durch den Reiseveranstalter
 
 <table>
   <thead>
     <tr>
       <th align="left">Station</th>
       <th align="left">Region</th>
-      <th align="left">Programm</th>
+      <th align="left">Aktivitäten</th>
     </tr>
   </thead>
   <tbody>
