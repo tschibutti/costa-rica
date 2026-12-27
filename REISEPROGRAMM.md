@@ -206,12 +206,13 @@
 
 ---
 
-## Offene Punkte (Abklärung mit dem Reiseveranstalter)
+## Offene Punkte
 
 ### Unterkünfte & Zimmer
 * **Station 1:** Welches Hotel am Rande von San José (nicht im Zentrum, Transfer ab SJO max. 45–60 Min., einfache Mietwagen-Übernahme an Tag 3) könnt ihr empfehlen?
 * **Station 2:** Wir haben das Hotel angepasst, damit wir das Dorf zu Fuss erleben können. Ausflüge und Strand machen wir mit dem Auto. Habt ihr Erfahrungen mit dem Vorschlag ([Olinca Boutique Hotel](https://www.hotelolinca.com/)) und könnt das empfehlen?
 * **Alle Hotels & Zimmertypen:** Könnt ihr sämtliche Hotels und Zimmertypen prüfen und bestätigen, dass sie für unsere Familie passen? Wie besprochen ist ein passender Mückenschutz für uns relevant.
+* **Verpflegung:** Bitte für alle Unterkünfte **nur Frühstück** einplanen (Abendessen spontan vor Ort).
 
 ### Transfer, Mietwagen & Versicherungen
 * **Flughafentransfer Tag 1:** Sind für den Privattransfer ab Flughafen SJO bereits 2 passende Kindersitze eingeplant?
@@ -220,3 +221,8 @@
 
 ### Ausflüge & Angebot
 * **Reservation sowie Privat- vs. Gruppen-Tour:** Könnt ihr alle aufgeführten Ausflüge prüfen und empfehlen, wo eine fixe Vorab-Reservation sinnvoll ist – und vorschlagen, wo eine Privat-Tour bzw. wo eine Gruppen-Tour sinnvoll oder möglich ist (wenn möglich eher am Anfang der Reise eine Privat-Tour und später Gruppentouren)?
+
+### Diverses
+* **Einreise nach Costa Rica:** Was ist für die Einreise (speziell mit Kindern, Schweizer Pässe, Impfungen/Dokumente) zu beachten?
+* **Zahlungsbedingungen:** Wie ist die Zahlung bei einer definitiven Buchung geregelt?
+* **Vor-Ort- & Notfallbetreuung:** Wie erreichen wir euch vor Ort im Notfall?
