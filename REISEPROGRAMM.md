@@ -1,6 +1,6 @@
 # Definitives Reiseprogramm – Costa Rica Familienreise 2027
 
-> 🗺️ **[Gesamte Costa-Rica-Route auf Google Maps anzeigen (7 Stationen ab/bis Flughafen SJO)](https://www.google.com/maps/dir/?api=1&origin=Juan+Santamaria+International+Airport+Alajuela+Costa+Rica&waypoints=Villas+del+Caribe+Puerto+Viejo+de+Talamanca+Costa+Rica%7CSelva+Verde+Lodge+Sarapiqui+Costa+Rica%7CHotel+Los+Lagos+Spa+Resort+La+Fortuna+Costa+Rica%7CHotel+Hacienda+Guachipelin+Costa+Rica%7CLocanda+Samara+Beach+Samara+Costa+Rica%7CCala+Lodge+Monteverde+Costa+Rica&destination=Juan+Santamaria+International+Airport+Alajuela+Costa+Rica&travelmode=driving)**
+> 🗺️ **[Gesamte Costa-Rica-Route auf Google Maps anzeigen (7 Stationen ab/bis Flughafen SJO)](https://www.google.com/maps/dir/?api=1&origin=Juan+Santamaria+International+Airport+Alajuela+Costa+Rica&waypoints=Olinca+Boutique+Hotel+Puerto+Viejo+de+Talamanca+Costa+Rica%7CSelva+Verde+Lodge+Sarapiqui+Costa+Rica%7CHotel+Los+Lagos+Spa+Resort+La+Fortuna+Costa+Rica%7CHotel+Hacienda+Guachipelin+Costa+Rica%7CLocanda+Samara+Beach+Samara+Costa+Rica%7CCala+Lodge+Monteverde+Costa+Rica&destination=Juan+Santamaria+International+Airport+Alajuela+Costa+Rica&travelmode=driving)**
 
 * **Reisezeitraum:** 19. April 2027 bis 18. Mai 2027 (29 Tage / 28 Nächte vor Ort; Rückflug am 17.05.2027 um 18:50 Uhr ab SJO, Ankunft in der Schweiz am 18.05.2027)
 * **Reisende:** Vater, Mutter, Tochter & Sohn
@@ -49,9 +49,9 @@
     <tr>
       <td><strong>Station 2</strong></td>
       <td><strong>Tag 3–8</strong><br>21.04. – 26.04.2027<br><em>(5 Nächte)</em></td>
-      <td><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Playa+Chiquita+Puerto+Viejo+de+Talamanca+Costa+Rica">Puerto Viejo de Talamanca</a></strong><br><code>Strand</code><br><strong>30 °C</strong></td>
-      <td><em>Offen</em><br>Optionen: <strong><a href="https://www.villasdelcaribe.com/">Villas del Caribe Beach Hotel</a></strong> <em>(Wetu)</em> <em>oder</em> <strong><a href="https://www.lakukulalodge.com/">La Kukula Lodge</a></strong><br><code>Pool</code></td>
-      <td>• <strong>Morgen:</strong> <code>[inkludiert]</code><br>• <strong>Abend:</strong> <code>[Hotel]</code> <em>(Villas del Caribe)</em> / <code>[Restaurant]</code> <em>(La Kukula Lodge)</em></td>
+      <td><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Olinca+Boutique+Hotel+Puerto+Viejo+de+Talamanca+Costa+Rica">Puerto Viejo de Talamanca</a></strong><br><code>Strand</code><br><strong>30 °C</strong></td>
+      <td><a href="https://www.hotelolinca.com/"><strong>Olinca Boutique Hotel</strong></a><br><em>(Quadruple Room / 2-Bedroom Villa)</em><br><code>Pool</code></td>
+      <td>• <strong>Morgen:</strong> <code>[inkludiert]</code><br>• <strong>Abend:</strong> <code>[Hotel]</code> / <code>[Restaurant]</code></td>
       <td>• <code>[geplant]</code> <strong>Hiking</strong> NP Cahuita<br>• <code>[spontan]</code> <strong>Refuge</strong> Jaguar Rescue Center<br>• <code>[spontan]</code> <strong>Baden</strong> Karibik-Strand &amp; Pool</td>
     </tr>
     <tr>
@@ -66,9 +66,9 @@
       <td><strong>Station 3</strong></td>
       <td><strong>Tag 8–12</strong><br>26.04. – 30.04.2027<br><em>(4 Nächte)</em></td>
       <td><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Selva+Verde+Lodge+Sarapiqui+Costa+Rica">Puerto Viejo de Sarapiquí</a></strong><br><code>Regenwald</code><br><strong>30 °C</strong></td>
-      <td><strong><a href="https://www.selvaverde.com/">Selva Verde Lodge</a></strong><br><em>(Zimmertyp pendent: Sarapiquí Standard vs. Rainforest Bungalow)</em><br><code>Pool (ggf. kühl)</code></td>
+      <td><strong><a href="https://www.selvaverde.com/">Selva Verde Lodge</a></strong><br><em>(Sarapiquí Standard Room)</em><br><code>Pool (ggf. kühl)</code></td>
       <td>• <strong>Morgen:</strong> <code>[inkludiert]</code><br>• <strong>Abend:</strong> <code>[Hotel]</code></td>
-      <td>• <code>[geplant]</code> <strong>Kultur</strong> Ananas-Farm-Tour mit Büffeln<br>• <code>[empfehlung]</code> <strong>Boots-Tour</strong> Río Sarapiquí<br>• <code>[empfehlung]</code> <strong>Kultur</strong> Tirimbina Schokoladentour<br>• <code>[spontan]</code> <strong>Hiking</strong> Hoteleigenes Reservat &amp; Frosch-Garten</td>
+      <td>• <code>[geplant]</code> <strong>Kultur</strong> Ananas-Farm-Tour mit Büffeln<br>• <code>[empfehlung]</code> <strong>Boots-Tour</strong> Río Sarapiquí<br>• <code>[empfehlung]</code> <strong>Kultur</strong> Tirimbina Schokoladentour<br>• <code>[spontan]</code> <strong>Hiking</strong> Hoteleigenes Reservat<br>• <code>[spontan]</code> <strong>Refuge</strong> Frog's Heaven <em>(Reservation für Abend-Tour um 17:30 Uhr notwendig)</em></td>
     </tr>
     <tr>
       <td colspan="5">
@@ -84,7 +84,7 @@
       <td><strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Hotel+Los+Lagos+Spa+Resort+La+Fortuna+Costa+Rica">La Fortuna / Arenal</a></strong><br><code>Thermalquellen</code><br><strong>28 °C</strong></td>
       <td><strong><a href="https://www.hotelloslagos.com/">Hotel Los Lagos Spa &amp; Resort</a></strong><br><em>(Superior Room)</em><br><code>Pool</code></td>
       <td>• <strong>Morgen:</strong> <code>[inkludiert]</code><br>• <strong>Abend:</strong> <code>[Hotel]</code></td>
-      <td>• <code>[geplant]</code> <strong>Hiking</strong> Mistico Hängebrücken<br>• <code>[empfehlung]</code> <strong>Boots-Tour</strong> Safari Float Río Peñas Blancas<br>• <code>[spontan]</code> <strong>Kultur</strong> Don Olivo Chocolate &amp; Fruit<br>• <code>[spontan]</code> <strong>Hiking</strong> Bogarin Sloth Trail<br>• <code>[spontan]</code> <strong>Baden</strong> 8 Thermalbecken, Rutschen &amp; Tiergärten <em>(Hotel)</em></td>
+      <td>• <code>[geplant]</code> <strong>Hiking</strong> Mistico Hängebrücken<br>• <code>[empfehlung]</code> <strong>Boots-Tour</strong> Safari Float Río Peñas Blancas<br>• <code>[spontan]</code> <strong>Kultur</strong> Don Olivo Chocolate &amp; Fruit<br>• <code>[spontan]</code> <strong>Kultur</strong> Soda &amp; Restaurante Rodríguez<br>• <code>[spontan]</code> <strong>Hiking</strong> Bogarin Sloth Trail<br>• <code>[spontan]</code> <strong>Baden</strong> 8 Thermalbecken, Rutschen &amp; Tiergärten <em>(Hotel)</em></td>
     </tr>
     <tr>
       <td colspan="5">
@@ -157,8 +157,6 @@
 
 ## Buchbares Programm für den Reiseveranstalter
 
-*(Enthält ausschliesslich vorab zu buchende Positionen mit Status `[geplant]` und `[empfehlung]`; alle `[spontan]`-Punkte und Fahrten-Stopps werden flexibel vor Ort organisiert.)*
-
 <table>
   <thead>
     <tr>
@@ -205,3 +203,20 @@
     </tr>
   </tbody>
 </table>
+
+---
+
+## Offene Punkte (Abklärung mit dem Reiseveranstalter)
+
+### Unterkünfte & Zimmer
+* **Station 1:** Welches Hotel am Rande von San José (nicht im Zentrum, Transfer ab SJO max. 45–60 Min., einfache Mietwagen-Übernahme an Tag 3) könnt ihr empfehlen?
+* **Station 2:** Wir haben das Hotel angepasst, damit wir das Dorf zu Fuss erleben können. Ausflüge und Strand machen wir mit dem Auto. Habt ihr Erfahrungen mit dem Vorschlag ([Olinca Boutique Hotel](https://www.hotelolinca.com/)) und könnt das empfehlen?
+* **Alle Hotels & Zimmertypen:** Könnt ihr sämtliche Hotels und Zimmertypen prüfen und bestätigen, dass sie für unsere Familie passen? Wie besprochen ist ein passender Mückenschutz für uns relevant.
+
+### Transfer, Mietwagen & Versicherungen
+* **Flughafentransfer Tag 1:** Sind für den Privattransfer ab Flughafen SJO bereits 2 passende Kindersitze eingeplant?
+* **Mietwagen & Kindersitze:** Könnt ihr einen *Toyota RAV4* oder *Hyundai Tucson* (4x4 Automatik) ohne GPS mit 2 passenden Kindersitzen (1× 5-Punkt-Gurt für den Sohn, 1× Sitz mit hoher Rückenlehne für die Tochter) bestätigen?
+* **Versicherungs-Policy:** Könnt ihr uns die detaillierte Versicherungs-Policy und den Vergleich mit Vollkasko ohne Selbstbehalt zustellen?
+
+### Ausflüge & Angebot
+* **Reservation sowie Privat- vs. Gruppen-Tour:** Könnt ihr alle aufgeführten Ausflüge prüfen und empfehlen, wo eine fixe Vorab-Reservation sinnvoll ist – und vorschlagen, wo eine Privat-Tour bzw. wo eine Gruppen-Tour sinnvoll oder möglich ist (wenn möglich eher am Anfang der Reise eine Privat-Tour und später Gruppentouren)?
